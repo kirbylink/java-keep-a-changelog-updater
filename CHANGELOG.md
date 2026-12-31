@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v2.0.26] - 2027-01-01
+### Changed
+- Update Maven dependencies
+
 ## [v2.0.25] - 2026-12-01
 ### Changed
 - Update Maven dependencies
@@ -150,6 +154,7 @@ appear in the `Security` category instead of `Fixed`.
 - Support for semantic versioning.
 
 [unreleased]: https://github.com/kirbylink/java-keep-a-changelog-updater/compare/main...HEAD
+[v2.0.26]: https://github.com/kirbylink/java-keep-a-changelog-updater/compare/v2.0.25...v2.0.26
 [v2.0.25]: https://github.com/kirbylink/java-keep-a-changelog-updater/compare/v2.0.24...v2.0.25
 [v2.0.24]: https://github.com/kirbylink/java-keep-a-changelog-updater/compare/v2.0.23...v2.0.24
 [v2.0.23]: https://github.com/kirbylink/java-keep-a-changelog-updater/compare/v2.0.22...v2.0.23
